@@ -1,0 +1,16 @@
+{
+  "name": "anti-sycophant",
+  "owner": {
+    "name": "machinesoul11"
+  },
+  "metadata": {
+    "description": "Skills that get AI assistants to stop agreeing with bad product ideas by default — pressure-test premises, separate hobbies from businesses, and refuse validation theater."
+  },
+  "plugins": [
+    {
+      "name": "anti-sycophant",
+      "source": "./",
+      "description": "Three skills (prove-the-premise, hobby-or-business, one-real-conversation) plus /validate-idea and /reality-check slash commands."
+    }
+  ]
+}

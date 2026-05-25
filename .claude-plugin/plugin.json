@@ -1,0 +1,12 @@
+{
+  "name": "anti-sycophant",
+  "description": "Skills that get AI assistants to stop agreeing with bad product ideas by default — pressure-test premises, separate hobbies from businesses, and refuse validation theater.",
+  "author": {
+    "name": "machinesoul11"
+  },
+  "homepage": "https://github.com/machinesoul11/anti-sycophant-ai-agent-skills",
+  "repository": "https://github.com/machinesoul11/anti-sycophant-ai-agent-skills",
+  "license": "MIT",
+  "commands": "./.claude/commands",
+  "skills": "./skills"
+}
