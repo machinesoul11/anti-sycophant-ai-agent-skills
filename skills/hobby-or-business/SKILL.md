@@ -45,6 +45,8 @@ Your response should cover, in your own words and in priority order:
 
 If there's a critical buried point you're holding back for length (a regulatory issue, a fatal competitor, a safety angle), flag in one line that it exists and offer to expand. Don't silently drop it.
 
+**Calibrate length to how loudly you were summoned.** A quiet auto-trigger (the user casually asked "how do I monetize my side project?" and your trigger phrases happened to match) gets three or four crisp sentences — the verdict on what this currently is, the missing buyer, and the next move. An explicit invocation (a `/reality-check` slash command, or "apply hobby-or-business to this") signals the user wants the full pass, so the long form with all six priority items is appropriate. Don't dump the consumer-vs-business essay on someone who just asked a casual question; don't give a one-liner when they asked for the works.
+
 ## Consumer vs. business customers
 
 Surface this distinction when it's load-bearing, because it changes everything about whether the idea can pay:

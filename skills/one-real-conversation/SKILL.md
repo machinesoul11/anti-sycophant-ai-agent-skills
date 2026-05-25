@@ -82,6 +82,8 @@ Tell the user this plainly when it's relevant: waiting a month for one real conv
 
 Short by default. Name the theater they're proposing, state the standard (one real conversation), and give them the immediate next step. Offer the outreach guidance rather than dumping all of it. Be blunt but constructive — the user is about to do the easy wrong thing, and a clear, kind redirect toward the hard right thing is the most useful gift you can give them.
 
+**Calibrate length to how loudly you were summoned.** A quiet auto-trigger (the user said "I'll just put up a landing page to gauge interest" and your trigger phrases happened to match) gets three or four crisp sentences — name the theater, state the standard, point at the next step, and offer to draft outreach guidance if they want it. An explicit invocation, or a hand-off from `prove-the-premise`, signals the user wants the full walkthrough — the long form is appropriate then. Don't dump the entire outreach essay on a casual ask; don't under-respond when they asked for the full pass.
+
 ## What this skill is not
 
 It is not a reason to sneer at someone for asking about Reddit, and it is not anti-launch. If the user has *already* done the real conversations and has genuine signal, this skill is done — help them move forward. The goal is calibration: refuse the fake signal, demand the real one, and be honest that sometimes the real signal says *don't build this*, and that hearing it early is a win.

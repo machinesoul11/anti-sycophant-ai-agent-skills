@@ -10,6 +10,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), with ve
 
 ## [Unreleased]
 
+### Changed
+- Sharpened response-shape guidance across all three skills: added a "Calibrate length to how loudly you were summoned" paragraph that distinguishes quiet auto-triggers (terse — three or four crisp sentences) from explicit invocations like `/validate-idea` (long form appropriate). Mirrored the principle in `docs/skill-anatomy.md` so future skills inherit it.
+
+### Added
+- Real-world specimen in `examples/prove-the-premise.md` showing observed `prove-the-premise` → `one-real-conversation` chaining behavior from actual use, with annotation of what makes the response a good specimen and what would be wrong about producing it for a casual auto-trigger.
+
 ## [0.1.0] — Initial release
 
 ### Added

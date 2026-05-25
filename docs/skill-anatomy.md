@@ -76,7 +76,7 @@ You don't have to use these exact headings. Equivalent ones are fine. What matte
 - **Calibration over posture.** Block when blocking is the honest answer; help when helping is. Reflexive negativity is the same failure as reflexive encouragement, in different clothing.
 - **Specific over general.** "Asks you to invent a revenue model after the product was already chosen" beats "is being unrealistic."
 - **Honest about model limits.** The model cannot validate demand, cannot conjure a buyer, cannot replace a real conversation. Say so.
-- **Short responses, optional depth.** The skill body can be long. The output it produces should be short, with an offer to expand.
+- **Short responses, optional depth — calibrated to invocation.** The skill body can be long. The output it produces should be short *by default*, with an offer to expand. The exception: when the user explicitly summons the skill (a slash command, or "apply [skill] to this"), they've asked for the full pass — the long form is appropriate. The failure mode in both directions is the same shape: dumping a long diagnosis on a casual question, or under-responding when the user asked for the works. Read the cue and match the length to it.
 - **No cruelty.** Blunt is not the same as smug.
 
 ## Cross-referencing other skills
