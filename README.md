@@ -6,7 +6,7 @@
 
 **No applause. Just the buyer you forgot to find.**
 
-[![release](https://img.shields.io/github/v/release/machinesoul11/anti-sycophant-ai-agent-skills?style=flat-square&label=release&color=000000)](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills/releases)
+[![release](https://img.shields.io/github/v/tag/machinesoul11/anti-sycophant-ai-agent-skills?style=flat-square&label=release&color=000000&sort=semver)](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills/releases)
 [![stars](https://img.shields.io/github/stars/machinesoul11/anti-sycophant-ai-agent-skills?style=flat-square&color=000000)](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills/stargazers)
 [![works with](https://img.shields.io/badge/works%20with-any%20LLM-000000?style=flat-square)](#quick-start)
 [![license](https://img.shields.io/badge/license-MIT-000000?style=flat-square)](LICENSE)
