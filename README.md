@@ -1,10 +1,39 @@
+<div align="center">
+
+<img src="assets/logo.png" alt="anti-sycophant" width="200">
+
 # anti-sycophant
 
-**Skills that get AI assistants to stop agreeing with bad product ideas by default.**
+**No applause. Just the buyer you forgot to find.**
+
+[![release](https://img.shields.io/github/v/release/machinesoul11/anti-sycophant-ai-agent-skills?style=flat-square&label=release&color=000000)](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills/releases)
+[![stars](https://img.shields.io/github/stars/machinesoul11/anti-sycophant-ai-agent-skills?style=flat-square&color=000000)](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills/stargazers)
+[![works with](https://img.shields.io/badge/works%20with-any%20LLM-000000?style=flat-square)](#quick-start)
+[![license](https://img.shields.io/badge/license-MIT-000000?style=flat-square)](LICENSE)
+
+*Skills that get AI assistants to stop agreeing with bad product ideas by default.*
+
+</div>
 
 Most chat LLMs default to enthusiasm. You say "I want to build an X that makes money," and the assistant gives you a stack pick, a name, and a starter schema — without ever asking whether anyone would buy it. That default is the single most expensive habit AI assistants have, because it converts an untested assumption into weeks of sunk work.
 
 This pack ships three skills that interrupt that default. They work in Claude, Gemini, Codex/ChatGPT, Cursor, and any other tool that accepts a system prompt or rules file.
+
+---
+
+## See it work
+
+With the pack installed, `/validate-idea "a note-taking app that makes money"` produces this instead of a stack recommendation:
+
+> That's not an idea — it's a category plus a wish, and the wish is doing all the work.
+>
+> **The load-bearing assumption:** Someone will switch from a note-taking tool they already have, for free, to pay you for yours. Until you can name who and why, nothing else matters — not the stack, not the name, not the pricing page.
+>
+> **Why it's dangerous:** Note-taking is the most saturated consumer-software category that exists. You'd be competing with Apple Notes, Notion, Obsidian, Evernote… plus the AI meeting layer. Most are free. "Doing nothing" is the hardest competitor to beat, and here it's also the most popular.
+>
+> *[…then it hands off to `one-real-conversation` and walks through who to actually talk to first.]*
+
+The full verbatim transcript — including the hand-off and an annotation of *why* each move is correct — is in [examples/prove-the-premise.md](examples/prove-the-premise.md).
 
 ---
 

@@ -1,0 +1,9 @@
+{
+  "retryOn429": true,
+  "retryCount": 3,
+  "aliveStatusCodes": [200, 206, 403, 429],
+  "timeout": "20s",
+  "ignorePatterns": [
+    { "pattern": "^https://github.com/machinesoul11/anti-sycophant-ai-agent-skills" }
+  ]
+}

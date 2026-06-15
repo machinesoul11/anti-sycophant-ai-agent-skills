@@ -1,0 +1,60 @@
+name: checks
+
+# Automates the mechanical steps from docs/release-checklist.md so broken
+# frontmatter, unparseable manifests, or dead links can't ship unnoticed.
+# Deliberately no LLM/eval step — see release-checklist.md for the manual
+# behavior checks that still require a human.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Validate skill frontmatter
+        run: |
+          python3 -c "
+          import yaml, glob, sys
+          ok = True
+          for f in sorted(glob.glob('skills/*/SKILL.md')):
+              body = open(f).read()
+              parts = body.split('---', 2)
+              if len(parts) < 3:
+                  print(f'{f}: NO FRONTMATTER'); ok=False; continue
+              try:
+                  meta = yaml.safe_load(parts[1])
+                  if not isinstance(meta, dict) or 'name' not in meta or 'description' not in meta:
+                      print(f'{f}: missing name or description'); ok=False; continue
+                  if meta['name'] != f.split('/')[1]:
+                      print(f'{f}: name field {meta[\"name\"]!r} does not match directory'); ok=False; continue
+                  print(f'{f}: OK')
+              except Exception as e:
+                  print(f'{f}: YAML ERROR -> {e}'); ok=False
+          sys.exit(0 if ok else 1)
+          "
+
+      - name: Validate plugin manifests parse
+        run: |
+          python3 -c "import json; [json.load(open(f)) for f in ['.claude-plugin/plugin.json', '.claude-plugin/marketplace.json']]; print('OK')"
+
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Markdown links
+        uses: gaurav-nelson/github-action-markdown-link-check@v1
+        with:
+          use-quiet-mode: "yes"
+          config-file: .github/mlc-config.json

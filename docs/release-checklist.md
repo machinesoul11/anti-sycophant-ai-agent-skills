@@ -1,10 +1,10 @@
 # Release checklist
 
-A short manual checklist for cutting a release. This pack is small enough that a CI pipeline would be more weight than it's worth — but skipping the checks entirely is how broken frontmatter ships.
+A short checklist for cutting a release. The mechanical checks (frontmatter, manifest parsing, links) now run automatically on every push and PR via [`.github/workflows/checks.yml`](../.github/workflows/checks.yml) — deliberately lightweight, with no LLM/eval step, because prompt *behavior* is the product and that still needs a human eye. The steps below marked **(CI)** are the automated ones, kept here so you can run them locally before pushing; the rest are judgment calls CI can't make for you.
 
 ## Before tagging a release
 
-### 1. Validate YAML frontmatter on every skill
+### 1. Validate YAML frontmatter on every skill — (CI)
 
 ```bash
 python3 -c "
@@ -40,7 +40,7 @@ description: >-
 
 Don't just read them — actually run them in a scratch directory. The Cursor `cp` snippet in particular has a history of collapsing three skills into one because they're all named `SKILL.md`; the explicit-rename form in the README guards against this, but verify it still copies all three.
 
-### 3. Verify Markdown links resolve
+### 3. Verify Markdown links resolve — (CI)
 
 ```bash
 # requires `markdown-link-check` from npm; install once with: npm i -g markdown-link-check
@@ -49,7 +49,7 @@ find . -name "*.md" -not -path "./node_modules/*" -print0 | xargs -0 -n1 markdow
 
 Or just open the rendered Markdown on GitHub and click through. For a repo this size, that's not unreasonable.
 
-### 4. Confirm `.claude-plugin/` JSON parses
+### 4. Confirm `.claude-plugin/` JSON parses — (CI)
 
 ```bash
 python3 -c "import json; [json.load(open(f)) for f in ['.claude-plugin/plugin.json', '.claude-plugin/marketplace.json']]; print('OK')"
