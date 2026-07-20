@@ -66,9 +66,15 @@ git tag -a v0.X.0 -m "Release v0.X.0 — <one-line summary>"
 git push origin v0.X.0
 ```
 
-### 7. Smoke-test the install path post-tag
+### 7. Publish the GitHub Release
 
-After the tag is up, try the actual marketplace install in a clean Claude Code session:
+A pushed tag is not a release surface. In GitHub, open **Releases → Draft a new release**, select the tag you just pushed, use the version and summary as the title, and copy the matching `CHANGELOG.md` section into the release notes. Publish it as the latest release.
+
+Before announcing the release, open the repository's public [Releases page](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills/releases) in a signed-out browser and confirm the version, notes, and source archives are visible.
+
+### 8. Smoke-test the install path post-release
+
+After the Release is public, try the actual marketplace install in a clean Claude Code session:
 
 ```
 /plugin marketplace add machinesoul11/anti-sycophant-ai-agent-skills

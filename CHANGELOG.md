@@ -10,6 +10,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), with ve
 
 ## [Unreleased]
 
+### Changed
+- Made the README release badge track published GitHub Releases rather than bare tags, and surfaced a 30-second post-install verification path backed by the existing three-skill behavior matrix.
+- Updated the release checklist to require publishing and publicly verifying a GitHub Release object after pushing a tag.
+
 ## [0.1.1] — 2026-06-15
 
 ### Changed

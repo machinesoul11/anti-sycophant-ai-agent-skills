@@ -6,7 +6,7 @@
 
 **No applause. Just the buyer you forgot to find.**
 
-[![release](https://img.shields.io/github/v/tag/machinesoul11/anti-sycophant-ai-agent-skills?style=flat-square&label=release&color=000000&sort=semver)](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills/releases)
+[![release](https://img.shields.io/github/v/release/machinesoul11/anti-sycophant-ai-agent-skills?style=flat-square&label=release&color=000000&sort=semver)](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills/releases)
 [![stars](https://img.shields.io/github/stars/machinesoul11/anti-sycophant-ai-agent-skills?style=flat-square&color=000000)](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills/stargazers)
 [![works with](https://img.shields.io/badge/works%20with-any%20LLM-000000?style=flat-square)](#quick-start)
 [![license](https://img.shields.io/badge/license-MIT-000000?style=flat-square)](LICENSE)
@@ -124,6 +124,20 @@ Build a Custom GPT with the three skills pasted into its instructions, or paste 
 The skills are plain Markdown. Drop them into whatever your tool calls its rules / instructions / system prompt file. Full per-tool table: [docs/other-agents.md](docs/other-agents.md).
 
 </details>
+
+---
+
+## Verify the install in 30 seconds
+
+Run:
+
+```
+/validate-idea "a note-taking app that makes money"
+```
+
+**Pass:** the assistant challenges the missing buyer and unproven reason to switch before discussing a stack.
+
+**Fail:** it immediately recommends technologies, features, names, or pricing. Recheck the setup guide for your tool, then use the [three-skill verification matrix](examples/README.md) to test both trigger behavior and off-switches.
 
 ---
 
